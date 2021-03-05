@@ -12,3 +12,5 @@ Pour cette analyse j'ai utilisé l'outil google d'audit de pages web : **LightHo
 
 ### Résultats Mobile
 
+### Technologies du site (Wappalyzer)
+![](https://zupimages.net/viewer.php?id=21/09/1t5c.jpg)
