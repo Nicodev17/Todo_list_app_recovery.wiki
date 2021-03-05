@@ -8,9 +8,5 @@ L'application Todolistme.net propose un service similaire à celui de notre appl
 
 Pour cette analyse j'ai utilisé l'outil google d'audit de pages web : **LightHouse**
 
-### Résultats Desktop
-
-### Résultats Mobile
-
-### Technologies du site (Wappalyzer)
+Vous trouverez les résultats de cet audit sur ce rapport : [Rapport de performance application todolistme](https://docs.google.com/document/d/1POXZiS1tATJkRaM6OWr28xpvi34kvFEWiufnhAVOoQU/edit?usp=sharing)
 
