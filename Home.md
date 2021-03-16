@@ -9,7 +9,7 @@ Vous pourrez aussi lire l'**Audit de performances** du site concurrent (partie 3
 
 Et enfin ici vous avez accès à la **Documentation Technique** du code du projet ainsi qu'à la **Documentation Utilisateur** de celui-ci. (Partie 4)
 
-## [EN] Welcome to the Todo_list_app_recovery wiki!
+## [EN] Welcome to the Todo_list_app_recovery wiki !
 
 Here you will find explanations on :
 
