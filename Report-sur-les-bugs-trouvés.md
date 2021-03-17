@@ -1,0 +1,1 @@
+## Bugs présents dans le code de base de l'application
