@@ -84,4 +84,4 @@ Vous pouvez aussi supprimer une ou plusieurs tâches d'un coup en cliquant sur l
 
 Souvenez vous que le bouton "Completed" affiche seulement les tâches complétées, il permet donc de voir précisément ce que vous supprimez lors du clic sur le bouton "Clear completed".
 
-Voilà vous êtes maintenant prêts à utiliser Todo-list App de façon optimale pour vous organiser ! 🥇
+**Voilà vous êtes maintenant prêts à utiliser Todo-list App de façon optimale pour vous organiser !** 🥇
