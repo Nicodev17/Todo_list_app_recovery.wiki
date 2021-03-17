@@ -1,1 +1,1 @@
-## Voici les améliorations (optionnelles) du code qui ont été réalisées
+## Voici les améliorations (optionnelles) qui ont été effectuées sur le code de l'application
